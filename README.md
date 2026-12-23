@@ -196,13 +196,13 @@ Lux Stays integrates Travlr ID:
 
 ## Authors
 
-- **Dipankar Sarkar** - [dipankar@travlrid.com](mailto:dipankar@travlrid.com) - [dipankar.name](https://www.dipankar.name)
-- **Gee Mann** - [gee@travlrid.com](mailto:gee@travlrid.com)
+- **Dipankar Sarkar** - [dipankar.name](https://www.dipankar.name)
+- **Gee Mann**
 
 ## Contact
 
 For questions, suggestions, or collaboration opportunities:
-- Email: dipankar@travlrid.com
+- Questions: [open an issue](https://github.com/sarkar-dipankar/travlrid-whitepaper/issues/new)
 - Website: [travlrid.com](https://travlrid.com)
 
 ## Contributing
