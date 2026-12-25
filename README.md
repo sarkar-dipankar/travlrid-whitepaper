@@ -209,6 +209,12 @@ For questions, suggestions, or collaboration opportunities:
 
 This is an open research document. Feedback and contributions are welcome. Please reach out to the authors for collaboration opportunities.
 
+## Releasing
+
+1. Update `CHANGELOG.md`: move the `[Unreleased]` entries under a new `## [X.Y.Z] - YYYY-MM-DD` heading.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The Release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
 ## License
 
 This document is provided for informational purposes. All rights reserved by the authors.
